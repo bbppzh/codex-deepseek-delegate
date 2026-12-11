@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+.env
+*.key
+.deepseek_api_key
+.pytest_cache/
+*.tmp
